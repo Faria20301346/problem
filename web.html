@@ -4,8 +4,9 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Assessment‑1 Solutions → বাস্তব জীবনের সমস্যা সমাধান</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
   <style>
-    body{font-family:Inter,system-ui,Arial;background:#f8fafc;color:#071024;margin:0}
+    body{font-family:'Inter',system-ui,Arial;background:#f8fafc;color:#071024;margin:0}
     header{background:linear-gradient(90deg,#0ea5e9,#3b82f6);color:white;padding:20px}
     .container{max-width:980px;margin:20px auto;padding:16px}
     .card{background:white;border-radius:10px;padding:16px;box-shadow:0 6px 20px rgba(2,6,23,0.08);margin-bottom:16px}
@@ -48,11 +49,11 @@
         <div>
           <label>Stopping distance s (m)</label><input id="p1_s" type="number" value="120"/>
           <div style="margin-top:10px"><button class="btn" onclick="solveP1()">হিসাব করে দেখাও</button></div>
-          <div id="p1_out" style="margin-top:12px;color:#0f172a;font-weight:700"></div>
+          <div id="p1_out" style="margin-top:12px;color:#0f172a;font-weight:700;white-space:pre-line"></div>
         </div>
       </div>
 
-      <p class="small" style="margin-top:12px;color:#475569">টীকা: এখানে গণিত হলো—প্রথমে সংরক্ষণ সূত্র (momentum) দিয়ে সংঘর্ষ-পরবর্তী v বের করা, তারপর v² = u² + 2as দিয়ে a, এবং F = (m₁+m₂)·a দিয়ে ব্রেকিং ফোর্স।</p>
+      <p class="small" style="margin-top:12px;color:#475569">টীকা: প্রথমে সংরক্ষণ সূত্র (momentum) দিয়ে v, তারপর v² = u² + 2as দিয়ে a, এরপর F = (m₁+m₂)·a → Braking force।</p>
     </section>
 
     <!-- Physics Q2 -->
@@ -70,7 +71,7 @@
           <label>ঘর্ষণ সহগ μ</label><input id="p2_mu" type="number" value="0.5" step="0.01"/>
           <label>g (m/s²)</label><input id="p2_g" type="number" value="9.8" step="0.01"/>
           <div style="margin-top:10px"><button class="btn" onclick="solveP2()">হিসাব করে দেখাও</button></div>
-          <div id="p2_out" style="margin-top:12px;color:#0f172a;font-weight:700"></div>
+          <div id="p2_out" style="margin-top:12px;color:#0f172a;font-weight:700;white-space:pre-line"></div>
         </div>
       </div>
     </section>
@@ -87,75 +88,4 @@
           <label>Pressure (mmHg)</label><input id="c_p" type="number" value="825"/>
         </div>
         <div>
-          <label>Temperature (°C)</label><input id="c_t" type="number" value="12"/>
-          <div style="margin-top:10px"><button class="btn" onclick="solveChem()">হিসাব করে দেখাও</button></div>
-          <div id="c_out" style="margin-top:12px;color:#0f172a;font-weight:700"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Biology -->
-    <section class="card">
-      <h2>Biology — ফুলজাত উদ্ভিদের double fertilization (বাগান/বীজ সংগ্রহ)</h2>
-      <p class="scenario"><strong>মূল বিষয়:</strong> Angiosperm-এ double fertilization: এক sperm → egg (zygote), অন্য sperm + 2 polar nuclei → endosperm (3n)।</p>
-      <p><strong>বাস্তব প্রয়োগ:</strong> বীজ সংগ্রহ এবং ভাল বীজের দানার পুষ্টি বোঝার জন্য এটি জানা জরুরি—উদ্যানপালন ও বীজ সংরক্ষণে কাজে লাগে।</p>
-      <p style="color:#334155">সংক্ষিপ্ত টিপস: চারদিকে পরাগায়ন নিশ্চিত করুন (pollinators), ফুলের সময়সূচি জানুন, এবং বীজ সংগ্রহের সময় শুকিয়ে থেকে নিন।</p>
-    </section>
-
-    <!-- Math -->
-    <section class="card">
-      <h2>Math — দৈনন্দিন বাজেট ও লোকেশন সমস্যা</h2>
-      <p class="scenario"><strong>প্রশ্ন 1:</strong> |2x + 3| &lt; 7 → সমাধান।</p>
-      <p><strong>বাস্তব প্রয়োগ:</strong> ধরা যাক x = অতিরিক্ত মাসিক খরচ (হাজার টাকায়), এই অসমতা নিশ্চিত করবে মোট অতিরিক্ত খরচ সীমায় থাকবে।</p>
-      <div style="display:flex;gap:8px;align-items:center;margin-top:8px">
-        <button class="btn" onclick="alert('সমাধান: -5 < x < 2 (রিয়েল নম্বর)')">Solve inequality</button>
-        <div style="margin-left:12px;color:#0f172a">Result: <code>x ∈ (-5, 2)</code></div>
-      </div>
-
-      <p class="scenario" style="margin-top:12px"><strong>প্রশ্ন 2:</strong> Cartesian (−4, −4) → polar coordinates।</p>
-      <p><strong>বাস্তব প্রয়োগ:</strong> মানচিত্র বা সাইট-লেআউটে কোন বিন্দুকে কেন্দ্র থেকে দূরত্ব ও কোণ হিসেবে প্রকাশ করতে হবে—এখানে r=4√2 ≈ 5.657, θ=5π/4 (৩য় কোয়াড্রান্ট)।</p>
-
-    </section>
-
-    <section class="card">
-      <h2>ডাউনলোড</h2>
-      <p class="small">পুরো ক্যালকুলেশনসহ Word ডকটি চাইলে ডাউনলোড করে নিতে পারো।</p>
-      <div class="tools">
-        <a class="btn" href="sandbox:/mnt/data/Assessment1_Corrections_QAC_INTERN.docx" download>Assessment1 Corrections (.docx)</a>
-      </div>
-    </section>
-
-  </main>
-
-  <footer>
-    <div class="container">একটি দ্রুত ওয়েব-টুল — চাইলে আমি এটাকে PDF-র জন্য প্রিন্ট-ফ্রেন্ডলি বানিয়ে দেব বা আরো উদাহরণ ও ছবি যোগ করব।</div>
-  </footer>
-
-  <script>
-    function solveP1(){
-      const m1=Number(document.getElementById('p1_m1').value);
-      const u1=Number(document.getElementById('p1_u1').value);
-      const m2=Number(document.getElementById('p1_m2').value);
-      const u2=Number(document.getElementById('p1_u2').value);
-      const s=Number(document.getElementById('p1_s').value);
-      const v=(m1*u1 + m2*u2)/(m1+m2);
-      const a= - (v*v)/(2*s);
-      const F=(m1+m2)*a;
-      document.getElementById('p1_out').innerText = `Post-collision v = ${v.toFixed(3)} m/s\nDeceleration a = ${a.toFixed(3)} m/s²\nBraking force (magnitude) = ${Math.abs(F).toFixed(1)} N`;
-    }
-    function solveP2(){
-      const m=Number(document.getElementById('p2_m').value);
-      const F=Number(document.getElementById('p2_F').value);
-      const mu=Number(document.getElementById('p2_mu').value);
-      const g=Number(document.getElementById('p2_g').value);
-      const R=m*g; const f=mu*R; const net=F-f; const a=net/m;
-      document.getElementById('p2_out').innerText = `Friction = ${f.toFixed(1)} N\nNet force = ${net.toFixed(1)} N\nAcceleration a = ${a.toFixed(3)} m/s²`;
-    }
-    function solveChem(){
-      const V=Number(document.getElementById('c_v').value); const Pmm=Number(document.getElementById('c_p').value); const Tdeg=Number(document.getElementById('c_t').value);
-      const P = Pmm/760; const R=0.082057; const T = Tdeg + 273.15; const n = (P*V)/(R*T); const mass = n*2.016;
-      document.getElementById('c_out').innerText = `n = ${n.toFixed(3)} mol\nMass H₂ = ${mass.toFixed(2)} g`;
-    }
-  </script>
-</body>
-</html>
+          <label>Temperature (°C)</label><input id=
